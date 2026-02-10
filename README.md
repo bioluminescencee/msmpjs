@@ -1,4 +1,10 @@
+# msmpjs
 A basic Node.js TypeScript API wrapper for interacting with the Minecraft Server Management Protocol (MSMP) using ES modules.
+# Installation
+Make sure `npm` is installed on your system and run the following:
+```
+$ npm i msmpjs
+```
 # Example usage
 ```js
 import { Client } from 'msmpjs';
@@ -26,4 +32,5 @@ server.on('disconnected', () => console.log('Disconnected from server'));
 You can find detailed typedoc documentation [here](https://bioluminescence.dev/msmpjs).
 # Links
 - [Github](https://github.com/bioluminescencee/msmpjs)
+- [npm](https://www.npmjs.com/package/msmpjs)
 - [Minecraft Wiki - Minecraft Server Management Protocol](https://minecraft.wiki/w/Minecraft_Server_Management_Protocol)
